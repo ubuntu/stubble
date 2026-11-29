@@ -1,0 +1,17 @@
+Computer Information
+--------------------
+Manufacturer: HUAWEI
+Family: MateBook E
+ProductName: PAK-AL09
+ProductSku: C233
+BaseboardManufacturer: HUAWEI
+BaseboardProduct: PAK-AL09-PCB
+Hardware IDs
+------------
+{b6566119-02f8-59ec-b14c-711ddf5f5fcc}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{71389a98-6ffd-57a0-9c54-f908a5dac8a1}   <- Manufacturer + Family + ProductName + ProductSku
+{e3b915e6-1cfa-5a6a-a97f-3e69c7792a60}   <- Manufacturer + Family + ProductName
+{f8f9e5cb-16e4-5d28-a099-b28ec87a6b00}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{7ea8b73b-2cbb-562b-aecc-7f0f64c42630}   <- Manufacturer + ProductSku
+{df5020fa-24d6-55a4-852f-485906936352}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{47783037-4c5c-527c-9d47-af0efb5edbfa}   <- Manufacturer + ProductName
