@@ -1,0 +1,16 @@
+Computer Information
+--------------------
+Manufacturer: Microsoft Corporation
+Family: Surface
+ProductName: Surface Pro X
+ProductSku: Surface_Pro_X_1876
+BaseboardManufacturer: Microsoft Corporation
+BaseboardProduct: Surface Pro X
+EDID: LGD0555
+Hardware IDs
+------------
+{21c23c53-98d5-5f92-8e8b-60bbea3509fe}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{1dc8ec42-9eeb-51b1-9490-0cb33bd7d23a}   <- Manufacturer + Family + ProductName + ProductSku
+{cfd77e02-45cc-5a46-9102-bf5881241933}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{38d5909b-b425-5db8-b533-1133e81465e8}   <- Manufacturer + ProductSku
+{c2deca53-d7d4-5d00-876c-98c5c7eb3cc2}   <- Manufacturer + ProductSku + EDID

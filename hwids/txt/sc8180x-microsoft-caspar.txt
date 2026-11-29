@@ -1,0 +1,14 @@
+Computer Information
+--------------------
+Manufacturer: Microsoft Corporation
+Family: Surface
+ProductName: Surface Pro X
+ProductSku: Surface_Pro_X_2010
+BaseboardManufacturer: Microsoft Corporation
+BaseboardProduct: Surface Pro X
+Hardware IDs
+------------
+{75b4817e-50ec-5e63-a904-1175cd1abff6}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{cdf510a8-d41c-54bf-b2c5-61ba10957019}   <- Manufacturer + Family + ProductName + ProductSku
+{69c2fd0d-8593-575f-b6af-5f70f0299ea4}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{aa2c30e9-117c-5aeb-a8aa-4b01761cf493}   <- Manufacturer + ProductSku
