@@ -1,0 +1,32 @@
+Computer Information
+--------------------
+BiosVendor: Microsoft Corporation
+BiosVersion: 175.222.235
+BiosMajorRelease: ff
+BiosMinorRelease: ff
+FirmwareMajorRelease: ff
+FirmwareMinorRelease: ff
+Manufacturer: Microsoft Corporation
+Family: Surface
+ProductName: Microsoft Surface Pro with 5G, 11th Edition
+ProductSku: Surface_Pro_with_5G_11th_Edition_2077
+EnclosureKind: 9
+BaseboardManufacturer: Microsoft Corporation
+BaseboardProduct: Microsoft Surface Pro with 5G, 11th Edition
+Hardware IDs
+------------
+{72026156-cbc0-580b-a38d-4d6ea43900b6}   <- Manufacturer + Family + ProductName + ProductSku + BiosVendor + BiosVersion + BiosMajorRelease + BiosMinorRelease
+{b2291938-cb6c-5e2a-8fdf-11f96bf8e8e5}   <- Manufacturer + Family + ProductName + BiosVendor + BiosVersion + BiosMajorRelease + BiosMinorRelease
+{84ebec26-0eeb-5141-adb5-7cf151cea34c}   <- Manufacturer + ProductName + BiosVendor + BiosVersion + BiosMajorRelease + BiosMinorRelease
+{3347040e-e50e-5507-8dbf-37ce08075624}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{3c0cdf6b-5c95-5f62-8dac-49a7f920ef8b}   <- Manufacturer + Family + ProductName + ProductSku
+{b4a7ee53-da84-5be4-82b2-0085557645fd}   <- Manufacturer + Family + ProductName
+{cffb5663-ee35-5530-9947-c0c5acc3fa4c}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{b66e46e8-55bc-50f5-9edf-506880eef090}   <- Manufacturer + ProductSku
+{4cd9b0b4-cce3-58e5-acf4-c28c6584fe6e}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{10b0d934-d716-5716-a5ee-1908347fd053}   <- Manufacturer + ProductName
+{3da454e8-be5a-5f1a-bab9-b64f7f3d9c57}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
+{ca2e5189-1d32-509f-88a0-d4ebcc721899}   <- Manufacturer + Family
+{aca387a9-183e-5da9-8f9d-f460c3f50f54}   <- Manufacturer + EnclosureKind
+{01597b1f-a5b0-5e2c-8659-935928dbc2cc}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
+{cc0aea32-ad2c-5013-8bed-cede6be8c9f4}   <- Manufacturer
