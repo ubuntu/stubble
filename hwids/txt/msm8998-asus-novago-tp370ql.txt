@@ -1,0 +1,10 @@
+Computer Information
+--------------------
+Manufacturer: ASUSTeK COMPUTER INC.
+ProductName: NovaGo TP370QL
+BaseboardManufacturer: ASUSTeK COMPUTER INC.
+BaseboardProduct: NovaGo TP370QL
+Hardware IDs
+------------
+{524eb73d-710c-51c5-a550-5c6cf7e651aa}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{aa820a13-919a-5d09-bb80-cc4f8ed69e4f}   <- Manufacturer + ProductName
