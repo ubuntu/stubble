@@ -1,0 +1,8 @@
+Computer Information
+--------------------
+Manufacturer: ASUS
+ProductName: QN10
+BaseboardProduct: ELMQN10
+Hardware IDs
+------------
+{f6189706-7dd6-5524-a5e8-3ab0f23d82ae}   <- Manufacturer + ProductName
