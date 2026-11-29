@@ -62,3 +62,18 @@ Hardware IDs
 {d752a22b-1fd8-53c3-89ef-8ca95618134a}	\<- Manufacturer + Family + ProductName + EDID
 {ca2ff828-b404-5253-9e0e-579c93bfb059}	\<- Manufacturer + Family + EDID
 {2ea92a70-ac64-51f7-a395-dc86b06f4e0a}	\<- Manufacturer + ProductSku + EDID
+
+Computer Information
+--------------------
+Manufacturer: Microsoft Corporation
+Family: Surface
+ProductName: Microsoft Surface Pro, 11th Edition
+ProductSku: Surface_Pro_11th_Edition_2076
+BaseboardManufacturer: Microsoft Corporation
+BaseboardProduct: Microsoft Surface Pro, 11th Edition
+EDID: SDC4195
+Hardware IDs
+------------
+{d752a22b-1fd8-53c3-89ef-8ca95618134a}   <- Manufacturer + Family + ProductName + EDID
+{ca2ff828-b404-5253-9e0e-579c93bfb059}   <- Manufacturer + Family + EDID
+{65bc7507-3ca6-5afa-9ea1-9fd1c099a3e7}   <- Manufacturer + ProductSku + EDID
