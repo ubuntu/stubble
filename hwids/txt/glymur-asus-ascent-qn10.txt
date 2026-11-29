@@ -1,0 +1,29 @@
+Computer Information
+--------------------
+BiosVendor: Insyde
+BiosVersion: QN10GLMQ.0210.2026.0907.1130
+BiosReleaseDate: 09/07/2026
+Manufacturer: ASUS
+Family: MiniPC
+ProductName: QN10
+ProductSku: ASUS-ASCENT-QN10
+EnclosureKind: 35
+BaseboardManufacturer: ASUSTeK COMPUTER INC.
+BaseboardProduct: ELMQN10
+Hardware IDs
+------------
+not available as 'BiosMajorRelease' unknown
+not available as 'BiosMajorRelease' unknown
+not available as 'BiosMajorRelease' unknown
+{22a0366d-6b67-58f3-845b-d43d65c8471d}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{908b2e9f-2751-5274-89d9-fe71a6d1c29c}   <- Manufacturer + Family + ProductName + ProductSku
+{101b1b43-2930-5284-9a8d-4dbe3ee5a13d}   <- Manufacturer + Family + ProductName
+{466788af-381a-52e3-868b-db638cbbd334}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{571f8442-4bdc-57a7-b87c-a2a80a361091}   <- Manufacturer + ProductSku
+{cc9ad3f7-c9d8-51c2-85c9-5f50a61bdfba}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{f6189706-7dd6-5524-a5e8-3ab0f23d82ae}   <- Manufacturer + ProductName
+{0bb11154-a369-56ae-8cac-20a65f39ece7}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
+{b8e50807-0410-579e-b2f7-f6c5ff23cd9d}   <- Manufacturer + Family
+{999b6c76-dc7b-5384-b975-e7ef6d913893}   <- Manufacturer + EnclosureKind
+{e5f6525c-a1ca-5500-be1b-57b5049dffc1}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
+{c4e7b7b9-2520-5397-8040-8ac279f540d8}   <- Manufacturer
