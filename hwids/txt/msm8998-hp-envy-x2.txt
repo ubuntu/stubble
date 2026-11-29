@@ -1,0 +1,13 @@
+Computer Information
+--------------------
+Manufacturer: HP
+Family: 103C_5335KV HP ENVY
+ProductName: HP ENVY x2 Detachable 12-e0xx
+BaseboardManufacturer: HP
+BaseboardProduct: 84E1
+Hardware IDs
+------------
+{13f15895-720f-5e1a-8634-9df8af80dc3e}   <- Manufacturer + Family + ProductName
+{d86c40e3-965b-5caa-aa9c-f9d488ff2e71}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{e0eacfb1-de5f-5a4b-bfcd-41f85d593acb}   <- Manufacturer + ProductName
+{fbdb7107-9deb-5955-95df-702736878e53}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
