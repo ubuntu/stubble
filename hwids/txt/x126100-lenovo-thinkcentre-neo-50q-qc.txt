@@ -1,0 +1,26 @@
+Computer Information
+--------------------
+BiosVendor: LENOVO
+BiosVersion: M60KT3BA
+BiosReleaseDate: 05/02/2025
+Manufacturer: LENOVO
+Family: ThinkCentre neo 50q QC
+ProductName: 13C8CTO1WW
+ProductSku: LENOVO_MT_13C8_BU_Think_FM_ThinkCentre neo 50q QC
+EnclosureKind: 23
+BaseboardManufacturer: LENOVO
+BaseboardProduct: 3393
+Hardware IDs
+------------
+{7200c6a7-a129-5ad3-b60e-7bfb80367259}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{55f7cadf-29a7-5f44-b0da-5d60db2d3d62}   <- Manufacturer + Family + ProductName + ProductSku
+{a7d3802c-0b79-52ca-b0df-fce36f9d2488}   <- Manufacturer + Family + ProductName
+{b5330b6c-dd44-548a-ae34-4fb03d69d5f7}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{260c6642-8b04-55ec-acaf-dc4a1725d25d}   <- Manufacturer + ProductSku
+{9c47f1f2-1a86-5a79-b9ce-b24b9029fb76}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{48022068-676f-5db9-8495-1a786f70b5a5}   <- Manufacturer + ProductName
+{659761ea-dc76-506e-bdc5-38eb5d394b39}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
+{1c1a4153-c3a4-55a6-bc6b-c939d6b3a716}   <- Manufacturer + Family
+{78cfbbd7-c5d4-5d24-9ad2-df6114c7d37d}   <- Manufacturer + EnclosureKind
+{4dc0d1e5-e2ff-5a7e-88b4-6d63b7f024a4}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
+{6de5d951-d755-576b-bd09-c5cf66b27234}   <- Manufacturer
