@@ -1,0 +1,15 @@
+Computer Information
+--------------------
+Manufacturer: SAMSUNG ELECTRONICS CO., LTD.
+Family: Galaxy Book4 Edge
+ProductName: Galaxy Book4 Edge
+ProductSku: GALAXY A5A5-PAKX
+BaseboardManufacturer: SAMSUNG ELECTRONICS CO., LTD.
+BaseboardProduct: NP960XMB-KB1US
+EDID: SDC4188
+Hardware IDs
+------------
+{adde1ac8-800d-531b-8358-335f24308e6f}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{1518cf55-bd92-5038-8add-a122b0335fe0}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{45153613-8171-51b1-930b-8aea3ab5c055}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{45153613-8171-51b1-930b-8aea3ab5c055}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct

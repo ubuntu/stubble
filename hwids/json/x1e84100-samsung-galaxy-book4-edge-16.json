@@ -1,0 +1,10 @@
+{
+    "type": "devicetree",
+    "name": "SAMSUNG ELECTRONICS CO., LTD. Galaxy Book4 Edge 16 (NP960XMB)",
+    "compatible": "samsung,galaxy-book4-edge-16",
+    "hwids": [
+        "adde1ac8-800d-531b-8358-335f24308e6f",
+        "1518cf55-bd92-5038-8add-a122b0335fe0",
+        "45153613-8171-51b1-930b-8aea3ab5c055"
+    ]
+}
