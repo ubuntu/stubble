@@ -9,7 +9,14 @@ import json
 import sys
 
 guid_regexp = re.compile(r'.*([0-9a-f]{8}-[0-9a-f]{4}-[0-5][0-9a-f]{3}-[089ab][0-9a-f]{3}-[0-9a-f]{12})', re.I)
-filter_regexp = re.compile(r".*<- (Manufacturer \+ EnclosureKind|Manufacturer \+ Family|Manufacturer|Manufacturer \+ BiosVendor|Manufacturer \+ BaseboardManufacturer \+ BaseboardProduct)$")
+filter_regexp = re.compile(
+    r"(?:.*<- (?:#\d+\s+)?(?:Manufacturer \+ EnclosureKind|Manufacturer \+ Family|Manufacturer|Manufacturer \+ BiosVendor|Manufacturer \+ BaseboardManufacturer \+ BaseboardProduct)"
+    r"|^\s*(?:11|12|13|14)\s+[A-Za-z-]+\s+[0-9a-f-]{36})\s*$",
+    re.I,
+)
+empty_sku_filter_regexp = re.compile(
+    r".*<- (?:#\d+\s+)?(?:Manufacturer \+ ProductSku|Manufacturer \+ ProductSku \+ BaseboardManufacturer \+ BaseboardProduct)\s*$"
+)
 
 def parse_hwid_file(hwid_file: Path, inpath: Path, outpath: Path) -> None:
     data: dict[str, str] = {
@@ -18,6 +25,7 @@ def parse_hwid_file(hwid_file: Path, inpath: Path, outpath: Path) -> None:
         'Compatible': 'FIXME!',
     }
     guids: list[UUID] = []
+    product_sku_empty = False
 
     # Check if outpath exists and preserve Compatible
     try:
@@ -29,14 +37,21 @@ def parse_hwid_file(hwid_file: Path, inpath: Path, outpath: Path) -> None:
 
     content = hwid_file.open().readlines()
     for line in content:
+        if line.startswith('Computer Information'):
+            product_sku_empty = False
+            continue
+        if line.startswith('ProductSku:'):
+            product_sku_empty = not line.split(':', 1)[1].strip()
+            continue
         for k in data:
             if line.startswith(k):
-                data[k] = line.split(':')[1].strip()
+                data[k] = line.split(':', 1)[1].strip()
                 break
         else:
             # Skip ambiguous HWIDs
-            m = filter_regexp.match(line)
-            if m is not None:
+            if filter_regexp.match(line) is not None:
+                continue
+            if product_sku_empty and empty_sku_filter_regexp.match(line) is not None:
                 continue
             guid = guid_regexp.match(line)
             if guid is not None:
