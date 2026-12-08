@@ -1,0 +1,14 @@
+Computer Information
+--------------------
+Manufacturer: Microsoft Corporation
+Family: Surface
+ProductName: Surface Pro 13in 12th Ed Snapdragon
+ProductSku: Surface_Pro_13in_12th_Ed_Snapdragon_2076
+BaseboardManufacturer: Microsoft Corporation
+BaseboardProduct: Surface Pro 13in 12th Ed Snapdragon
+EDID: LGD07cf
+Hardware IDs
+------------
+{9ef8ea13-6649-571e-9a8d-c4974e5815be}   <- Manufacturer + Family + ProductName + EDID
+{b0faeec2-9ba8-5a3a-8e5c-045ccdf40a6f}   <- Manufacturer + Family + EDID
+{0b444246-e146-5126-be30-516ff54c6f7d}   <- Manufacturer + ProductSku + EDID
