@@ -1,0 +1,26 @@
+Computer Information
+--------------------
+BiosVendor: Microsoft Corporation
+BiosVersion: 7.4560.155
+BiosReleaseDate: 04/27/2026
+Manufacturer: Microsoft Corporation
+Family: Surface
+ProductName: Surface Pro 13in 12th Ed Snapdragon
+ProductSku: Surface_Pro_13in_12th_Ed_Snapdragon_2076
+EnclosureKind: 9
+BaseboardManufacturer: Microsoft Corporation
+BaseboardProduct: Surface Pro 13in 12th Ed Snapdragon
+Hardware IDs
+------------
+{7dc9bd4f-05c7-5c14-a19a-fcf39e147fe0}   <- Manufacturer + Family + ProductName + ProductSku + BaseboardManufacturer + BaseboardProduct
+{d2c74220-dd0f-5bee-9eb6-17b7e4db6e13}   <- Manufacturer + Family + ProductName + ProductSku
+{9855103c-9033-551c-886c-fbc691b8eb1b}   <- Manufacturer + Family + ProductName
+{acabf3bf-2cbf-538e-bf59-d7082bcc27f8}   <- Manufacturer + ProductSku + BaseboardManufacturer + BaseboardProduct
+{977ddc72-2f26-5cd5-9b99-bb0cade87846}   <- Manufacturer + ProductSku
+{043210a4-af8a-5636-89eb-841d4831dc44}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{2cb60605-dd88-5cd1-be39-ffe0403fed02}   <- Manufacturer + ProductName
+{05c381ee-b46b-5d22-866e-9f0865133a8c}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
+{ca2e5189-1d32-509f-88a0-d4ebcc721899}   <- Manufacturer + Family
+{aca387a9-183e-5da9-8f9d-f460c3f50f54}   <- Manufacturer + EnclosureKind
+{a583c967-9639-5e90-8c84-5f3391651aab}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
+{cc0aea32-ad2c-5013-8bed-cede6be8c9f4}   <- Manufacturer
