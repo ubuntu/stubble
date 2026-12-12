@@ -1,0 +1,21 @@
+Computer Information
+--------------------
+BiosVendor: Insyde
+BiosVersion: X1407QA.314
+BiosReleaseDate: 05/22/2026
+Manufacturer: ASUSTeK COMPUTER INC.
+Family: ASUS Vivobook 14
+ProductName: ASUS Vivobook 14 X1407QA_X1407QA
+EnclosureKind: a
+BaseboardManufacturer: ASUSTeK COMPUTER INC.
+BaseboardProduct: X1407QA
+Hardware IDs
+------------
+{af52a449-f48c-58f4-a37d-ebe4d5492302}   <- Manufacturer + Family + ProductName
+{03001eb0-1ca9-5471-979a-3216030eb89c}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{87fde16f-5709-5135-8986-8079469adff8}   <- Manufacturer + ProductName
+{c62de106-3b06-5f8d-b33c-843d24b00818}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
+{aac36ff8-1558-5d00-b637-36a524a4c4d7}   <- Manufacturer + Family
+{665276be-80c5-5e5d-929f-fa85d18e2d50}   <- Manufacturer + EnclosureKind
+{83542aec-9b0c-5b26-9431-41f0195b9059}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
+{65605ed1-09e2-57aa-bd0f-a26c1d35433f}   <- Manufacturer

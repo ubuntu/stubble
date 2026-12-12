@@ -1,0 +1,11 @@
+{
+    "type": "devicetree",
+    "name": "ASUSTeK COMPUTER INC. ASUS Vivobook 14",
+    "compatible": "asus,vivobook-14-x1407qa",
+    "hwids": [
+        "af52a449-f48c-58f4-a37d-ebe4d5492302",
+        "03001eb0-1ca9-5471-979a-3216030eb89c",
+        "87fde16f-5709-5135-8986-8079469adff8",
+        "c62de106-3b06-5f8d-b33c-843d24b00818"
+    ]
+}
