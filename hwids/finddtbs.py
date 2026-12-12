@@ -33,9 +33,10 @@ def collect_machdb_compats(machdb_file: Path):
 
 def find_dtbs(dtbdir: Path, compatibles_in: list[str]):
     files = []
-    dtb_files = dtbdir.glob('**/*[!el2].dtb')
+    dtb_files = dtbdir.glob('**/*.dtb')
     for dtb_file in dtb_files:
-        # XXX: Filter el2
+        if dtb_file.name.endswith('-el2.dtb'):
+            continue
         with open(dtb_file, 'rb') as f:
             fdt = libfdt.Fdt(f.read())
             root = fdt.path_offset('/')
