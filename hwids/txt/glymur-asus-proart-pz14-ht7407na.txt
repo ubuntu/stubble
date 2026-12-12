@@ -1,0 +1,21 @@
+Computer Information
+--------------------
+BiosVendor: Insyde
+BiosVersion: HT7407NA.309
+BiosReleaseDate: 08/20/2026
+Manufacturer: ASUS
+Family: ProArt PZ14
+ProductName: ProArt PZ14 HT7407NA
+EnclosureKind: 20
+BaseboardManufacturer: ASUSTeK COMPUTER INC.
+BaseboardProduct: HT7407NA
+Hardware IDs
+------------
+{2df5f8d3-fbd1-5af3-9168-841b376cdee0}   <- Manufacturer + Family + ProductName
+{fe5f498c-9e87-54d8-96ab-66a2c20ab597}   <- Manufacturer + ProductName + BaseboardManufacturer + BaseboardProduct
+{9a35a0bb-7b19-58ef-bc0c-6051ed101c7d}   <- Manufacturer + ProductName
+{58c8aa55-813e-56cd-90c7-da03a83020e9}   <- Manufacturer + Family + BaseboardManufacturer + BaseboardProduct
+{44e3c9d3-7f6f-5b1c-9dff-bf7dc533307b}   <- Manufacturer + Family
+{cffb64b7-9f72-59c4-ad25-b1ed61e8a2ab}   <- Manufacturer + EnclosureKind
+{e5040c17-eb1e-5050-a463-d6c9bafd2a8f}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
+{c4e7b7b9-2520-5397-8040-8ac279f540d8}   <- Manufacturer

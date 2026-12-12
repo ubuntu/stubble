@@ -1,0 +1,11 @@
+{
+    "type": "devicetree",
+    "name": "ASUS ProArt PZ14",
+    "compatible": "asus,proart-pz14-ht7407na",
+    "hwids": [
+        "2df5f8d3-fbd1-5af3-9168-841b376cdee0",
+        "fe5f498c-9e87-54d8-96ab-66a2c20ab597",
+        "9a35a0bb-7b19-58ef-bc0c-6051ed101c7d",
+        "58c8aa55-813e-56cd-90c7-da03a83020e9"
+    ]
+}
