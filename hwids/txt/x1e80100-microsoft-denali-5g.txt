@@ -30,3 +30,18 @@ Hardware IDs
 {aca387a9-183e-5da9-8f9d-f460c3f50f54}   <- Manufacturer + EnclosureKind
 {01597b1f-a5b0-5e2c-8659-935928dbc2cc}   <- Manufacturer + BaseboardManufacturer + BaseboardProduct
 {cc0aea32-ad2c-5013-8bed-cede6be8c9f4}   <- Manufacturer
+
+Computer Information
+--------------------
+Manufacturer: Microsoft Corporation
+Family: Surface
+ProductName: Microsoft Surface Pro with 5G, 11th Edition
+ProductSku: Surface_Pro_with_5G_11th_Edition_2077
+BaseboardManufacturer: Microsoft Corporation
+BaseboardProduct: Microsoft Surface Pro with 5G, 11th Edition
+EDID: SDC4195
+Hardware IDs
+------------
+{964ebd66-d7b1-58f3-a3d0-8a47d0e018ed}   <- Manufacturer + Family + ProductName + EDID
+{ca2ff828-b404-5253-9e0e-579c93bfb059}   <- Manufacturer + Family + EDID
+{f8245a4a-19ec-57a7-8efe-6e0175e94cca}   <- Manufacturer + ProductSku + EDID
