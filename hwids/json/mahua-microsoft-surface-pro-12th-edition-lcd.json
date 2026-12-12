@@ -1,0 +1,10 @@
+{
+    "type": "devicetree",
+    "name": "Microsoft Surface Pro 12th Edition (LCD)",
+    "compatible": "microsoft,surface-pro-12th-edition-lcd",
+    "hwids": [
+        "9ef8ea13-6649-571e-9a8d-c4974e5815be",
+        "b0faeec2-9ba8-5a3a-8e5c-045ccdf40a6f",
+        "0b444246-e146-5126-be30-516ff54c6f7d"
+    ]
+}
