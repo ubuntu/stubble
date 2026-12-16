@@ -1,0 +1,18 @@
+{
+    "type": "devicetree",
+    "name": "Samsung Galaxy Book2 Go",
+    "compatible": "samsung,galaxy-book2-go",
+    "hwids": [
+        "7777d423-fb14-56c0-adb1-11dccd6ea6c4",
+        "44536077-24e7-51c7-aa4c-6e16cea8d6d9",
+        "6e7019cf-4a30-50fb-9294-9c5b452bf88a",
+        "567d0749-eecd-5b91-9139-34e6f15e06c9",
+        "21f454a4-8847-500e-bbe7-23918772e6c9",
+        "f9ac8f71-a77b-597a-b30e-dfa452be4b4c",
+        "c3da3498-96da-53ae-b994-9942279d6134",
+        "47d84a92-b231-5bf8-aa5d-fa9bd466df87",
+        "7e5f5e7e-859e-5e24-a6c4-299fe1234f53",
+        "adbcb057-fe5a-55e5-83f6-a49a2e96383b",
+        "36f17b9c-84fb-5e27-b5b1-247919a5a5db"
+    ]
+}
